@@ -51,18 +51,23 @@
         </section>
         <section class="logiciels">
             <div class="logiciel">
-                <h3>💻 Logiciel 1</h3>
-                <p>Description...</p>
+                <h3>Visual Studio Code</h3>
+                <p>C'est un est un éditeur de code léger et performant développé par Microsoft, 
+            offrant de nombreuses extensions pour programmer facilement dans différents langages.
+            </p>
             </div>
         
             <div class="logiciel">
-                <h3>💻 Logiciel 2</h3>
-                <p>Description...</p>
+                <h3>Azure DevOps</h3>
+                <p>C'est une plateforme de Microsoft qui permet de gérer le développement d’un projet 
+                    grâce au versionnement, aux pipelines d’intégration/déploiement continu et 
+                    à la collaboration d’équipe
+                </p>
             </div>
         
             <div class="logiciel">
-                <h3>💻 Logiciel 3</h3>
-                <p>Description...</p>
+                <h3></h3>
+                <p></p>
             </div>
         </section>
     </main>
