@@ -90,9 +90,7 @@ h2 {
 
 /* LOGICIELS */
 .logiciels {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+
     padding: 20px;
 }
 
