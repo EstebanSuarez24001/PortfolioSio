@@ -97,10 +97,20 @@
         </section>
 
     
-        <h2 id="Réalisation">Réalisation</h2>
-        <section class="Réalisation">
-            <p>Vous pouvez ici présenter vos projets ou captures d'écran.</p>
-        </section>
+       <h2 id="Réalisation">Réalisation</h2>
+<section class="realisations">
+    <div class="projet">
+        <img src="https://img.freepik.com/photos-gratuite/concept-hebergement-site-web-lumiere-vive_23-2149406783.jpg?semt=ais_hybrid&w=740&q=80" alt="Capture d'écran du portfolio">
+        <div class="projet-info">
+            <h3>Développement et déploiement de mon portfolio</h3>
+            <p>
+                J'ai conçu et développé ce portfolio en HTML, CSS et un peu de JavaScript pour présenter mes compétences, mon parcours et mes projets. Il est entièrement responsive et déployé en ligne pour être accessible partout.
+            </p>
+            <a href="#" class="btn">Voir le projet</a>
+        </div>
+    </div>
+</section>
+
 
       
         <h2 id="contact">Contactez-moi</h2>
