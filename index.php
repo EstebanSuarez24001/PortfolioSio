@@ -64,6 +64,7 @@
                     Un éditeur de code rapide et puissant doté de nombreuses extensions pour faciliter le développement dans tous les langages.
                 </p>
             </div>
+
             <div class="logiciel">
                 <img src="https://logos-world.net/wp-content/uploads/2024/10/Azure-DevOps-Logo.png" alt="Azure DevOps">
                 <h3>Azure DevOps</h3>
@@ -71,48 +72,48 @@
                     Une plateforme de Microsoft permettant la gestion de projet, le versionnement et l’intégration/déploiement continu.
                 </p>
             </div>
+
             <div class="logiciel">
                 <img src="https://static.vecteezy.com/system/resources/previews/027/127/463/non_2x/javascript-logo-javascript-icon-transparent-free-png.png" alt="JavaScript">
                 <h3>JavaScript</h3>
                 <p>
                     Un langage essentiel du développement web permettant de rendre les pages interactives et dynamiques.
                 </p>
-                <div class="logiciel">
-    <img src="https://images.icon-icons.com/2108/PNG/512/docker_icon_130955.png" alt="Nginx">
-    <h3>Docker</h3>
-    <p>
-        Docker est une plateforme qui permet de créer, déployer et exécuter des applications dans des conteneurs. Ces conteneurs isolent l’application et ses dépendances pour qu’elle fonctionne de manière identique sur n’importe quel environnement, ce qui facilite le développement et le déploiement.
-    </p>
-</div>
+            </div>
 
-<div class="logiciel">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/VirtualBox_2024_Logo.svg/1200px-VirtualBox_2024_Logo.svg.png" alt="C">
-    <h3>VirtualBox</h3>
-    <p>
-        VirtualBox est un logiciel de virtualisation qui permet d’exécuter plusieurs systèmes d’exploitation sur une seule machine physique. Il est idéal pour tester des OS différents, configurer des environnements de développement ou expérimenter sans toucher à son ordinateur principal.
-    </p>
-</div>
+            <div class="logiciel">
+                <img src="https://images.icon-icons.com/2108/PNG/512/docker_icon_130955.png" alt="Docker">
+                <h3>Docker</h3>
+                <p>
+                    Docker est une plateforme qui permet de créer, déployer et exécuter des applications dans des conteneurs. Ces conteneurs isolent l’application et ses dépendances pour un fonctionnement identique sur n’importe quel environnement.
+                </p>
+            </div>
 
+            <div class="logiciel">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/VirtualBox_2024_Logo.svg/1200px-VirtualBox_2024_Logo.svg.png" alt="VirtualBox">
+                <h3>VirtualBox</h3>
+                <p>
+                    VirtualBox est un logiciel de virtualisation qui permet d’exécuter plusieurs systèmes d’exploitation sur une seule machine physique. Idéal pour tester différents OS ou configurer des environnements sans toucher à son ordinateur principal.
+                </p>
             </div>
         </section>
 
-    
-       <h2 id="Réalisation">Réalisation</h2>
-<section class="realisations">
-    <div class="projet">
-        <img src="https://img.freepik.com/photos-gratuite/concept-hebergement-site-web-lumiere-vive_23-2149406783.jpg?semt=ais_hybrid&w=740&q=80" alt="Capture d'écran du portfolio">
-        <div class="projet-info">
-            <h3>Développement et déploiement de mon portfolio</h3>
-            <p>
-                J'ai conçu et développé ce portfolio en HTML, CSS et un peu de JavaScript pour présenter mes compétences, mon parcours et mes projets. Il est entièrement responsive et déployé en ligne pour être accessible partout.
-            </p>
-            <a href="#" class="btn">Voir le projet</a>
-        </div>
-    </div>
-</section>
+        <!-- Réalisations -->
+        <h2 id="Réalisation">Réalisation</h2>
+        <section class="realisations">
+            <div class="projet">
+                <img src="https://img.freepik.com/photos-gratuite/concept-hebergement-site-web-lumiere-vive_23-2149406783.jpg?semt=ais_hybrid&w=740&q=80" alt="Capture d'écran du portfolio">
+                <div class="projet-info">
+                    <h3>Développement et déploiement de mon portfolio</h3>
+                    <p>
+                        J'ai conçu et développé ce portfolio en HTML, CSS et un peu de JavaScript pour présenter mes compétences, mon parcours et mes projets. Il est entièrement responsive et déployé en ligne pour être accessible partout.
+                    </p>
+                    <a href="#" class="btn">Voir le projet</a>
+                </div>
+            </div>
+        </section>
 
-
-      
+        <!-- Contact -->
         <h2 id="contact">Contactez-moi</h2>
         <section class="contact">
             <div class="contact-info">
