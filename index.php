@@ -26,7 +26,7 @@
                 Je suis actuellement étudiant en BTS SIO au lycée saint-benigne à Dijon, sortant d’un bac technologique STMG, j’ai toujours été attiré par l’informatique et curieux au sujet de ce domaine
             </p>
         </section>
-        <h2>Mon Parcour</h2>
+        <h2>Mon Parcours</h2>
 
         <section class="parcours">
 
