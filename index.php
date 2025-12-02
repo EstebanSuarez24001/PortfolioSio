@@ -22,14 +22,11 @@
     <main>
         <section class="intro">
             <h1>SUAREZ Esteban</h1>
-            <div class="image-top">
-                <img src="https://doc1.ecoledirecte.com/PhotoEleves/0211090W_62736b68625572556e4e38/37626652496a59.jpg">
-               </div>
             <p>
                 Je suis actuellement étudiant en BTS SIO au lycée saint-benigne à Dijon, sortant d’un bac technologique STMG, j’ai toujours été attiré par l’informatique et curieux au sujet de ce domaine
             </p>
         </section>
-        <h2>Mon Parcours</h2>
+        <h2>Mon Parcour</h2>
 
         <section class="parcours">
 
