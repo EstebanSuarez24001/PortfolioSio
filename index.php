@@ -13,13 +13,13 @@
                 <li><a href="#">Accueil</a></li>
                 <li><a href="#Réalisation">Réalisation</a></li>
                 <li><a href="#contact">Contactez moi</a></li>
+                <li><a href="#compétences">Compétences</a></li>
                 <li><a href="https://www.linkedin.com/in/esteban-suarez-btssio/" target="_blank" class="linkedin">LinkedIn</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <!-- Introduction -->
         <section class="intro">
             <h1>SUAREZ Esteban</h1>
             <p>
@@ -27,14 +27,12 @@
             </p>
         </section>
 
-        <!-- Description BTS SIO -->
         <section class="bts-sio-description">
             <p>
                 🎓 Formation polyvalente et technique, le BTS SIO me permet d’acquérir des compétences solides en développement, administration réseau et gestion de projets informatiques. Ce cursus prépare efficacement à intégrer le monde professionnel de l’informatique, en alliant théorie et pratique autour de projets concrets.
             </p>
         </section>
 
-        <!-- Parcours -->
         <h2>Mon Parcours</h2>
         <section class="parcours">
             <div class="etape">
@@ -54,7 +52,6 @@
             </div>
         </section>
 
-        <!-- Logiciels utilisés -->
         <h2 class="titre-logiciels">Les Logiciels que j'utilise</h2>
         <section class="logiciels">
             <div class="logiciel">
@@ -98,7 +95,6 @@
             </div>
         </section>
 
-        <!-- Réalisations -->
         <h2 id="Réalisation">Réalisation</h2>
         <section class="realisations">
             <div class="projet">
@@ -113,7 +109,6 @@
             </div>
         </section>
 
-        <!-- Contact -->
         <h2 id="contact">Contactez-moi</h2>
         <section class="contact">
             <div class="contact-info">
@@ -143,6 +138,19 @@
     </div>
 
 </section>
+<h2 id="Competences">Compétences</h2>
+<section class="Competences">
+    <div class="Competences">
+        <h3>Docker – Bases maîtrisées</h3>
+        <p>
+            J’ai appris à créer et gérer des conteneurs à partir d’images, 
+            à héberger un site web avec Apache2 dans un conteneur, 
+            à utiliser Docker Compose pour orchestrer plusieurs services 
+            et à comprendre l’organisation des fichiers YAML.
+        </p>
+    </div>
+</section>
+
 
     </main>
 </body>

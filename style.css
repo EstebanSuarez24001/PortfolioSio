@@ -233,5 +233,43 @@ h2 {
     color: #d0d7e2;
 }
 
+.logiciel, .langue {
+    transition: 0.2s;
+}
 
+.logiciel:hover, .langue:hover {
+    transform: scale(1.03);
+}
 
+/* ----- SECTION COMPÉTENCES ----- */
+
+.competences {
+    background-color: #25344d;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    margin-bottom: 30px;
+}
+
+.competence {
+    background-color: #2e405c;
+    padding: 18px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.competence:hover {
+    transform: scale(1.03);
+}
+
+.competence h3 {
+    color: #ffd966;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.competence p {
+    color: #c9d4e1;
+    font-size: 1rem;
+    line-height: 1.5;
+}
