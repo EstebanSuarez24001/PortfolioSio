@@ -121,6 +121,29 @@
                 <p><strong>Ville :</strong> <span class="ville">Dijon, Bourgogne-Franche-Comté</span></p>
             </div>
         </section>
+        <h2 class="titre-langues">Langues que je maîtrise</h2>
+<section class="langues">
+    
+    <div class="langue">
+        <img src="https://flagcdn.com/w80/fr.png" alt="Français">
+        <h3>Français</h3>
+        <p>Langue maternelle — excellente maîtrise orale et écrite.</p>
+    </div>
+
+    <div class="langue">
+        <img src="https://flagcdn.com/w80/es.png" alt="Espagnol">
+        <h3>Espagnol</h3>
+        <p>Niveau C1 — très bonne maîtrise de la langue dans un contexte personnel, scolaire et professionnel.</p>
+    </div>
+
+    <div class="langue">
+        <img src="https://flagcdn.com/w80/gb.png" alt="Anglais">
+        <h3>Anglais</h3>
+        <p>Niveau B2 — excellente compréhension et expression, capable d'échanger avec fluidité.</p>
+    </div>
+
+</section>
+
     </main>
 </body>
 </html>

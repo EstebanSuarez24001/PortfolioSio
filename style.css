@@ -191,14 +191,46 @@ h2 {
 }
 
 
-@media (max-width: 768px) {
-    .projet {
-        flex-direction: column;
-    }
+/* ----- SECTION LANGUES ----- */
 
-    .projet img {
-        max-width: 100%;
-    }
+.titre-langues {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 2rem;
+    color: white;
+}
+
+.langues {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.langue {
+    background-color: #25344d;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    color: #b7c7d8;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+.langue img {
+    width: 70px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.langue h3 {
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.langue p {
+    font-size: 0.95rem;
+    color: #d0d7e2;
 }
 
 
