@@ -8,6 +8,7 @@
 </head>
 <body>
     <header>
+        
         <nav class="navbar">
             <ul>
                 <li><a href="#">Accueil</a></li>
@@ -17,21 +18,47 @@
                 <li><a href="https://www.linkedin.com/in/esteban-suarez-btssio/" target="_blank" class="linkedin">LinkedIn</a></li>
             </ul>
         </nav>
+        
     </header>
 
     <main>
+        
         <section class="intro">
             <h1>SUAREZ Esteban</h1>
             <p>
-                Je suis actuellement étudiant en BTS SIO au lycée Saint-Benigne à Dijon, sortant d’un bac technologique STMG. J’ai toujours été attiré par l’informatique et curieux de ce domaine.
-            </p>
-        </section>
+            Actuellement étudiant en <strong>BTS SIO option SISR</strong>, je me passionne pour 
+            l’administration système, la virtualisation et la cybersécurité. 
+            J’aime comprendre ce qui se passe “derrière la machine”, optimiser un réseau,
+            sécuriser une infrastructure ou déployer des environnements techniques.
+        </p>
 
-        <section class="bts-sio-description">
-            <p>
-                🎓 Formation polyvalente et technique, le BTS SIO me permet d’acquérir des compétences solides en développement, administration réseau et gestion de projets informatiques. Ce cursus prépare efficacement à intégrer le monde professionnel de l’informatique, en alliant théorie et pratique autour de projets concrets.
-            </p>
-        </section>
+        <p>
+            Après le BTS, je souhaite poursuivre mes études vers une 
+            <strong>licence professionnelle, un master ou une école d’ingénieur</strong> 
+            afin de me spécialiser davantage dans les métiers liés aux systèmes, réseaux et à la sécurité informatique.
+        </p>
+    </div>
+
+    <h2 class="titre-metiers">Métiers que je vise</h2>
+
+    <div class="metiers-cards">
+        <div class="metier-card">
+            <h3>Administrateur Systèmes & Réseaux</h3>
+            <p>Gestion des serveurs, supervision du réseau et optimisation des infrastructures.</p>
+        </div>
+
+        <div class="metier-card">
+            <h3>Analyste Cybersécurité</h3>
+            <p>Détection, prévention et gestion des incidents de sécurité.</p>
+        </div>
+
+        <div class="metier-card">
+            <h3>Ingénieur Cloud</h3>
+            <p>Déploiement d’architectures cloud, conteneurisation et environnements distribués.</p>
+        </div>
+    </div>
+
+</section>
 
         <h2>Mon Parcours</h2>
         <section class="parcours">
@@ -107,6 +134,22 @@
                     <a href="#" class="btn">Voir le projet</a>
                 </div>
             </div>
+            <div class="projet">
+    <img src="https://appmaster.io/api/_files/QsSz55Kp9QZnZyprJbMRcX/download/" alt="Projet Docker">
+    <div class="projet-info">
+        <h3>Déploiement Docker - Conteneur Apache2</h3>
+        <p>
+            Projet de TD BTS SIO SISR : création d’un conteneur Apache2 sur Debian avec Docker 13. 
+            Déploiement d’une page HTML et accès via port forwarding pour tester le site web.
+        </p>
+        <p>
+            <strong>Compétences mobilisées :</strong> gestion de conteneurs, configuration Linux, port forwarding, rédaction technique.
+        </p>
+        <a href="https://drive.google.com/uc?export=download&id=186RnUVEpQ9Bjw8Poa5fNFReg8up0FFhz" target="_blank" class="btn">Voir le projet</a>
+    </div>
+</div>
+
+
         </section>
 
         <h2 id="contact">Contactez-moi</h2>

@@ -148,7 +148,7 @@ h2 {
     background-color: #25344d;
     border-radius: 10px;
     overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
     flex-wrap: wrap;
 }
 
@@ -190,9 +190,7 @@ h2 {
     background-color: #378233;
 }
 
-
 /* ----- SECTION LANGUES ----- */
-
 .titre-langues {
     margin-top: 40px;
     margin-bottom: 20px;
@@ -214,7 +212,7 @@ h2 {
     border-radius: 12px;
     text-align: center;
     color: #b7c7d8;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
 }
 
 .langue img {
@@ -233,21 +231,22 @@ h2 {
     color: #d0d7e2;
 }
 
-.logiciel, .langue {
+.logiciel,
+.langue {
     transition: 0.2s;
 }
 
-.logiciel:hover, .langue:hover {
+.logiciel:hover,
+.langue:hover {
     transform: scale(1.03);
 }
 
 /* ----- SECTION COMPÉTENCES ----- */
-
 .competences {
     background-color: #25344d;
     padding: 20px;
     border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
     margin-bottom: 30px;
 }
 
@@ -272,4 +271,68 @@ h2 {
     color: #c9d4e1;
     font-size: 1rem;
     line-height: 1.5;
+}
+
+/* ----- SECTION PRÉSENTATION + MÉTIERS VISÉS ----- */
+.presentation-metiers {
+    background-color: #25344d;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.titre-presentation {
+    text-align: center;
+    color: #ffffff;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    background-color: #8798b3;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.presentation-metiers p {
+    color: #b7c7d8;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* ---- METIERS ---- */
+.titre-metiers {
+    text-align: center;
+    color: #ffffff;
+    background-color: #8798b3;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 30px 0 20px 0;
+    font-size: 1.8rem;
+}
+
+.metiers-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.metier-card {
+    background-color: #1f2a40;
+    padding: 20px;
+    border-radius: 12px;
+    color: #d0d7e2;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease;
+}
+
+.metier-card h3 {
+    margin-bottom: 12px;
+    color: #ffd966;
+}
+
+/* Petit zoom au survol */
+.metier-card:hover {
+    transform: scale(1.03);
 }
